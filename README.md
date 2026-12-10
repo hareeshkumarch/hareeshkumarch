@@ -4,13 +4,13 @@
 
 # Chamarti Hareesh Kumar
 
-**B.Tech Student · ML Enthusiast · Coder**
+**AI/ML Engineer at Express Analytics**
 
-Karunya University
+B.Tech Graduate, Karunya University
 
-<img src="https://img.shields.io/badge/Machine%20Learning-6A5ACD?style=for-the-badge" alt="Machine Learning" />
-<img src="https://img.shields.io/badge/Data%20Science-6A5ACD?style=for-the-badge" alt="Data Science" />
-<img src="https://img.shields.io/badge/Time%20Series-6A5ACD?style=for-the-badge" alt="Time Series" />
+<img src="https://img.shields.io/badge/Agentic%20AI-6A5ACD?style=for-the-badge" alt="Agentic AI" />
+<img src="https://img.shields.io/badge/Predictive%20Modelling-6A5ACD?style=for-the-badge" alt="Predictive Modelling" />
+<img src="https://img.shields.io/badge/Advanced%20Analytics-6A5ACD?style=for-the-badge" alt="Advanced Analytics" />
 
 </div>
 
@@ -18,9 +18,10 @@ Karunya University
 
 ## About Me
 
-- 🎓 Pursuing B.Tech at **Karunya University**
-- 🔭 Interested in **coding, machine learning and data science**
-- 📈 Building forecasting and analytics tools end to end
+- 💼 AI/ML Engineer at **Express Analytics**
+- 🤖 Building **advanced agentic AI applications**
+- 📈 Delivering **predictive modelling** and **advanced analytics** solutions
+- 🎓 B.Tech graduate from **Karunya University**
 - 🤝 Looking to collaborate on technical things and development
 
 ## Tech Stack

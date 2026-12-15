@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero-banner.svg" width="100%" alt="Hi, I'm Chamarti Hareesh Kumar. AI/ML Engineer | Agentic AI Builder. Python · FastAPI · LangGraph · Next.js · TypeScript. Building agentic AI and analytics @ Express Analytics." />
+  <img src="assets/hero-banner.svg" width="100%" alt="Chamarti Hareesh Kumar, AI/ML Engineer · Agentic AI Builder. Building agentic AI and analytics @ Express Analytics." />
 </p>
 
 <p align="center">
@@ -7,28 +7,13 @@
 </p>
 
 <p align="center">
-  <img src="assets/projects-header.svg" width="100%" alt="Featured Projects" />
+  <img src="assets/projects.svg" width="100%" alt="Featured projects: forecast_app, AI-BI-Prompt-Engine, analytics, Adoptimiser, finance_Agent, CreditFraudSentinel" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/hareeshkumarch/forecast_app"><img src="assets/projects/forecast_app.svg" width="49%" alt="forecast_app: Demand forecasting platform that backtests and ranks models, on FastAPI and Next.js." /></a>
-  <a href="https://github.com/hareeshkumarch/AI-BI-Prompt-Engine"><img src="assets/projects/AI-BI-Prompt-Engine.svg" width="49%" alt="AI-BI-Prompt-Engine: AI BI workspace that turns plain-English questions into guarded, read-only SQL and charts." /></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/hareeshkumarch/analytics"><img src="assets/projects/analytics.svg" width="49%" alt="analytics: Agentic analytics workspace where LangGraph agents answer with validated DuckDB queries." /></a>
-  <a href="https://github.com/hareeshkumarch/Adoptimiser"><img src="assets/projects/Adoptimiser.svg" width="49%" alt="Adoptimiser: Multi-channel ad intelligence for Meta, Google, TikTok and LinkedIn, driven by LangGraph agents." /></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/hareeshkumarch/finance_Agent"><img src="assets/projects/finance_Agent.svg" width="49%" alt="finance_Agent: Personal finance platform run by five specialized AI agents on FastAPI and LangChain." /></a>
-  <a href="https://github.com/hareeshkumarch/CreditFraudSentinel"><img src="assets/projects/CreditFraudSentinel.svg" width="49%" alt="CreditFraudSentinel: Fraud detection that feeds GraphSAGE GNN embeddings into a LightGBM classifier." /></a>
+  <sub>Open a project: <a href="https://github.com/hareeshkumarch/forecast_app"><b>forecast_app</b></a> · <a href="https://github.com/hareeshkumarch/AI-BI-Prompt-Engine"><b>AI-BI-Prompt-Engine</b></a> · <a href="https://github.com/hareeshkumarch/analytics"><b>analytics</b></a> · <a href="https://github.com/hareeshkumarch/Adoptimiser"><b>Adoptimiser</b></a> · <a href="https://github.com/hareeshkumarch/finance_Agent"><b>finance_Agent</b></a> · <a href="https://github.com/hareeshkumarch/CreditFraudSentinel"><b>CreditFraudSentinel</b></a></sub>
 </p>
 
 <p align="center">
   <img src="assets/tech-stack.svg" width="100%" alt="Tech stack: Python, TypeScript, FastAPI, Next.js, React, LangGraph, LangChain, PostgreSQL, Supabase, DuckDB, Docker, Tailwind CSS, LightGBM, Jupyter" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/hareeshkumarch?tab=repositories"><sub>More on my repositories page</sub></a>
 </p>
